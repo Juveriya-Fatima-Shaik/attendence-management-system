@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>AttendEase</h1>
+    <p>Student Attendance Management System</p>
+</header>
+
+<main>
+
+    <section class="form-section">
+        <h2>Add Student</h2>
+
+        <input type="text" id="studentName" placeholder="Enter student name">
+
+        <button onclick="addStudent()">Add Student</button>
+    </section>
+
+    <section class="attendance-section">
+
+        <div class="section-header">
+            <h2>Student Attendance</h2>
+            <button onclick="markAllPresent()">Mark All Present</button>
+        </div>
+
+        <div id="studentList"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>AttendEase © 2026 | Attendance Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
